@@ -5,6 +5,15 @@
 
 Download: [Installer](https://github.com/cobra-computer-s-brainware-AG/E-Rechnung/releases)
 
+## 2.0.1.41
+* ### NEU: Prüfung der innergemeinschaftlichen Lieferung
+  Bei der innergemeinschaftlichen Lieferung werden neu das Lieferland und die USt-IdNr. des Käufers geprüft.
+
+* ### Bugfixes und Diverse
+  Die Steuerart `O`, Storno, Export und die Prüfung von Format und Platzhaltern wurden verbessert.
+
+  Die Einstellungen, der Viewer und diverse Meldungen wurden überarbeitet.
+
 ## 2.0.1.4
 * ### NEU: Platzhalter `{Rechnungstyp}`
   Der neue Systemplatzhalter gibt `Rechnung`, `Storno` oder `Gutschrift` aus und kann in der Vorlage und im Kontakteintrag verwendet werden.
